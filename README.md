@@ -1,1 +1,1 @@
-README dosyanın içindedir.
+Dosyanın içinde README mevcuttur.
